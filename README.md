@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0146-lru-cache) |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
 | [0347-top-k-frequent-elements](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0347-top-k-frequent-elements) |
 | [0740-delete-and-earn](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0740-delete-and-earn) |
 | [0981-time-based-key-value-store](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0981-time-based-key-value-store) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0093-restore-ip-addresses) |
 | [0127-word-ladder](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0139-word-break) |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
 | [0412-fizz-buzz](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0412-fizz-buzz) |
 | [0474-ones-and-zeroes](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0516-longest-palindromic-subsequence) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0029-divide-two-integers) |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0190-reverse-bits) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Memoization
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
 | [0239-sliding-window-maximum](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0239-sliding-window-maximum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Queue
@@ -501,4 +505,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/krithikashreeL/LeetcodeV2/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
