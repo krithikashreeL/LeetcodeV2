@@ -38,7 +38,7 @@ function findKthLargest(nums: number[], k: number): number {
     console.log(arr)
     for (let i = 0; i < k; i++) {
         max = arr[0]
-        console.log("i", i, max)
+        // console.log("i", i, max)
         let lastelement = arr[arr.length - 1]
         arr[0] = lastelement
         arr.pop()
