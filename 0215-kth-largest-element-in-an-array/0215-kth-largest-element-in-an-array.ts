@@ -35,7 +35,7 @@ function findKthLargest(nums: number[], k: number): number {
     }
     let arr = heapify(nums)
     let max = arr[0]
-    console.log(arr)
+    // console.log(arr)
     for (let i = 0; i < k; i++) {
         max = arr[0]
         // console.log("i", i, max)
