@@ -28,11 +28,11 @@ function findCircleNum(isConnected: number[][]): number {
     let seenNode = new Set()
     let seenPath = new Set()
     function path(node, currentPath) {
-        console.log("inside path")
+        // console.log("inside path")
         let val = map.get(node)
-       console.log("node", node, "val" , val)
+    //    console.log("node", node, "val" , val)
         for (const item of val) {
-             console.log("node", node, "val" , val, item)
+            //  console.log("node", node, "val" , val, item)
             if (!seenNode.has(item)) {
                 seenNode.add(item)
                 currentPath.add(item)
@@ -53,7 +53,7 @@ function findCircleNum(isConnected: number[][]): number {
             path(item[0], currentPath)
         }
     }
-    console.log("seenPath", seenPath)
+    // console.log("seenPath", seenPath)
 
 
     return seenPath.size
