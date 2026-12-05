@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
+| [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
 ## String
 |  |
 | ------- |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0279-perfect-squares) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0322-coin-change) |
+| [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Heap (Priority Queue)
 |  |
@@ -383,12 +385,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
+| [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Recursion
 |  |
