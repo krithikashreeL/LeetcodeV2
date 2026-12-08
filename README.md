@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 ## String
 |  |
 | ------- |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Heap (Priority Queue)
 |  |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Recursion
 |  |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0310-minimum-height-trees) |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -532,4 +536,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0187-repeated-dna-sequences) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
