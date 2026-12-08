@@ -1,7 +1,6 @@
 function canVisitAllRooms(rooms: number[][]): boolean {
 
-    let canUnlock = new Array(rooms.length).fill(false)
-    canUnlock[0] = true
+  
 
     let queue = [0]
     let seen = new Set()
@@ -11,7 +10,7 @@ function canVisitAllRooms(rooms: number[][]): boolean {
         let paths = rooms[head]
         seen.add(head)
         for (let item of paths) {
-            canUnlock[item] = true
+            // canUnlock[item] = true
             if (!seen.has(item)) {
                 queue.push(item)
             }
