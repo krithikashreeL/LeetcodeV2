@@ -17,6 +17,6 @@ function canVisitAllRooms(rooms: number[][]): boolean {
             }
         }
     }
-    console.log(canUnlock,canUnlock.filter(item => item == false) )
+    // console.log(canUnlock,canUnlock.filter(item => item == false) )
     return canUnlock.filter(item => item == false).length <= 0
 };
