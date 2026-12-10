@@ -51,12 +51,12 @@ function shortestAlternatingPaths(n: number, redEdges: number[][], blueEdges: nu
             for (const [c, path] of children) {
                 if (c !== color) {
                     for (const item of path) {
-                      let key = `${item}|${c}`
+                        let key = `${item}|${c}`
 
-                    if (!seen.has(key)) {
-                        seen.add(key)
-                        queue.push([item, c, step + 1])
-                    }
+                        if (!seen.has(key)) {
+                            seen.add(key)
+                            queue.push([item, c, step + 1])
+                        }
                     }
                 }
             }
@@ -65,7 +65,7 @@ function shortestAlternatingPaths(n: number, redEdges: number[][], blueEdges: nu
 
         return -1
     }
-    console.log(graph)
+    // console.log(graph)
 
     let result = [0]
 
