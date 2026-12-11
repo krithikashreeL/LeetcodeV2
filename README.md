@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0124-binary-tree-maximum-path-sum) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1376-time-needed-to-inform-all-employees) |
 ## Binary Tree
 |  |
 | ------- |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0841-keys-and-rooms) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1376-time-needed-to-inform-all-employees) |
 ## String
 |  |
 | ------- |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/krithikashreeL/LeetcodeV2/tree/master/0841-keys-and-rooms) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1129-shortest-path-with-alternating-colors) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/krithikashreeL/LeetcodeV2/tree/master/1376-time-needed-to-inform-all-employees) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/krithikashreeL/LeetcodeV2/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Heap (Priority Queue)
 |  |
