@@ -1,32 +1,29 @@
 function findCircleNum(isConnected: number[][]): number {
-
-
     let seen = new Set()
+    let count = 0
     let n = isConnected.length
-    function dfs(node) {
-        let paths = isConnected[node]
+    function bfs(parent) {
+        let queue = [parent]
 
-        for (let i = 0; i < n; i++) {
-            if ( i !== node && paths[i] == 1 && !seen.has(i)) {
-                seen.add(i)
-                dfs(i)
-                // seen.delete(i)
+        while (queue.length > 0) {
+            let head = queue.shift()!
+            let val = isConnected[head]
+
+            for (let i = 0; i < n; i++) {
+                if (val[i] == 1 && !seen.has(i)) {
+                    queue.push(i)
+                    seen.add(i)
+                }
             }
         }
 
-        return
-
     }
 
-    let count = 0
-
-
-    for(let i = 0; i < n; i++){
-        if(!seen.has(i)){
-            dfs(i)
+    for (let i = 0; i < n; i++) {
+        if (!seen.has(i)) {
             count += 1
+            bfs(i)
         }
     }
-
     return count
 };
