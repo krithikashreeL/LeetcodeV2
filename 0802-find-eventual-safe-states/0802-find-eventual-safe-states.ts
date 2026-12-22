@@ -1,64 +1,64 @@
 function eventualSafeNodes(graph: number[][]): number[] {
 
-
-    let terminalNodes = new Set<number>()
+    let terminalNodes = new Set()
 
     for (let i = 0; i < graph.length; i++) {
-        let item = graph[i]
-        if (item.length < 1) {
+        if (graph[i].length == 0) {
             terminalNodes.add(i)
         }
     }
 
-    if (terminalNodes.size == 0) {
-        return []
-    }
 
-
-    let result = new Set<number>()
     let memo = new Map<number, boolean>()
 
-    function dfs(path, parent, src) {
+    function traverse(parent, path) {
+        if (memo.has(parent)) {
+            return memo.get(parent)
+        }
         if (path.has(parent)) {
             return false
         }
 
-        if (memo.has(parent)) {
-            return memo.get(parent)
-        }
-        if (terminalNodes.has(parent)) {
+        let child = graph[parent]
+
+        if (child.length == 0) {
             memo.set(parent, true)
             return true
         }
-
-        let nextSteps = graph[parent]
         path.add(parent)
-        for (const n of nextSteps) {
-            let isSafe = dfs(path, n, src)
 
-            if (!isSafe) {
-                path.delete(parent)
+        for (const c of child) {
+
+            let local = traverse(c, path)
+            if (local == false) {
                 memo.set(parent, false)
+                path.delete(c)
                 return false
             }
+
+
         }
-        path.delete(parent)
+
         memo.set(parent, true)
         return true
 
     }
 
 
-    for (let i = 0; i < graph.length; i++) {
-        let seen = new Set()
-        if (dfs(seen, i, i)) {
-            result.add(i)
-        }
+    let result = []
 
+    for (let i = 0; i < graph.length; i++) {
+
+        let path = new Set<number>()
+
+        if (traverse(i, path)) {
+            result.push(i)
+        }
     }
 
-    // console.log(result)
-    return Array.from(result)
+    return result
+
+
+
+
 };
-
-
