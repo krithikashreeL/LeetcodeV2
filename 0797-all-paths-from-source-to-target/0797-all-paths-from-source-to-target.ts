@@ -4,7 +4,7 @@ function allPathsSourceTarget(graph: number[][]): number[][] {
     let n = graph.length
     
     let queue :[number, number[]][]  = [[0, [0]]]
-    console.log(graph[0])
+    // console.log(graph[0])
     while (queue.length > 0) {
         let [parent, path] = queue.shift()!
         if (parent == n - 1) {
